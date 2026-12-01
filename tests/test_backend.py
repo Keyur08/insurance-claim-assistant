@@ -1,17 +1,9 @@
-"""Unit tests for backend/service.py (Person 1).
-
-Run from the repo root:  pytest tests/test_backend.py -v
-A fixed AS_OF date keeps deadline tests reproducible.
-"""
-
 import pytest
 
 from backend import service
 
 AS_OF = "2026-12-01"
 
-
-# ---- get_policy ---------------------------------------------------------
 
 def test_get_policy_found_ignores_case_and_spaces():
     policy = service.get_policy("  hp-1001 ")
@@ -23,8 +15,6 @@ def test_get_policy_unknown_returns_none():
     assert service.get_policy("XYZ-999") is None
     assert service.get_policy("") is None
 
-
-# ---- build_checklist (UC1, UC3) ----------------------------------------
 
 def test_checklist_health_hospitalization():
     checklist = service.build_checklist("health", "hospitalization")
@@ -47,8 +37,6 @@ def test_checklist_unknown_claim_type_raises():
         service.build_checklist("health", "theft")
 
 
-# ---- check_eligibility (UC5, N2) ----------------------------------------
-
 def test_eligible_within_deadline():
     policy = service.get_policy("MT-2002")
     result = service.check_eligibility(policy, "accident", "2026-11-28", as_of=AS_OF)
@@ -68,7 +56,7 @@ def test_late_filing_is_flagged_for_review():
 
 
 def test_claim_type_not_covered():
-    policy = service.get_policy("HP-1001")  # health policy
+    policy = service.get_policy("HP-1001")
     result = service.check_eligibility(policy, "theft", "2026-11-28", as_of=AS_OF)
     assert result["ok"] is False
     assert "does not cover" in result["reason"]
@@ -89,7 +77,7 @@ def test_future_incident_date_rejected():
 
 
 def test_incident_outside_policy_period_rejected():
-    policy = service.get_policy("MT-2002")  # starts 2026-06-01
+    policy = service.get_policy("MT-2002")
     result = service.check_eligibility(policy, "accident", "2026-05-15", as_of=AS_OF)
     assert result["ok"] is False
     assert "outside the policy period" in result["reason"]
@@ -99,8 +87,6 @@ def test_missing_policy_rejected():
     result = service.check_eligibility(None, "accident", "2026-11-28", as_of=AS_OF)
     assert result["ok"] is False
 
-
-# ---- find_missing / summarize_claim (UC4) -------------------------------
 
 def test_find_missing_case_insensitive():
     checklist = service.build_checklist("health", "hospitalization")
@@ -120,8 +106,6 @@ def test_summary_incomplete_and_complete():
     assert full["missing"] == []
     assert full["status"] == "Ready to submit"
 
-
-# ---- data integrity -----------------------------------------------------
 
 def test_every_covered_claim_has_a_rule():
     for pid in ["HP-1001", "HP-1002", "HP-1003", "MT-2001", "MT-2002",
