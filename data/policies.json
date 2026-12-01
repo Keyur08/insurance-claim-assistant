@@ -1,0 +1,105 @@
+{
+  "_note": "Synthetic data for coursework only. No real people or policies.",
+  "policies": [
+    {
+      "policy_id": "HP-1001",
+      "holder_name": "Test User A",
+      "policy_type": "health",
+      "status": "active",
+      "start_date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "sum_insured": 500000,
+      "covered_claims": ["hospitalization", "day_care", "maternity"]
+    },
+    {
+      "policy_id": "HP-1002",
+      "holder_name": "Test User B",
+      "policy_type": "health",
+      "status": "active",
+      "start_date": "2026-04-01",
+      "end_date": "2027-03-31",
+      "sum_insured": 300000,
+      "covered_claims": ["hospitalization", "day_care"]
+    },
+    {
+      "policy_id": "HP-1003",
+      "holder_name": "Test User C",
+      "policy_type": "health",
+      "status": "expired",
+      "start_date": "2025-01-01",
+      "end_date": "2025-12-31",
+      "sum_insured": 200000,
+      "covered_claims": ["hospitalization"]
+    },
+    {
+      "policy_id": "MT-2001",
+      "holder_name": "Test User D",
+      "policy_type": "motor",
+      "status": "active",
+      "start_date": "2026-02-15",
+      "end_date": "2027-02-14",
+      "sum_insured": 800000,
+      "covered_claims": ["accident", "theft", "windshield"]
+    },
+    {
+      "policy_id": "MT-2002",
+      "holder_name": "Test User E",
+      "policy_type": "motor",
+      "status": "active",
+      "start_date": "2026-06-01",
+      "end_date": "2027-05-31",
+      "sum_insured": 600000,
+      "covered_claims": ["accident", "theft", "windshield"]
+    },
+    {
+      "policy_id": "MT-2003",
+      "holder_name": "Test User F",
+      "policy_type": "motor",
+      "status": "active",
+      "start_date": "2026-03-10",
+      "end_date": "2027-03-09",
+      "sum_insured": 400000,
+      "covered_claims": ["accident"]
+    },
+    {
+      "policy_id": "HM-3001",
+      "holder_name": "Test User G",
+      "policy_type": "home",
+      "status": "active",
+      "start_date": "2026-01-20",
+      "end_date": "2027-01-19",
+      "sum_insured": 2500000,
+      "covered_claims": ["fire", "flood", "burglary"]
+    },
+    {
+      "policy_id": "HM-3002",
+      "holder_name": "Test User H",
+      "policy_type": "home",
+      "status": "active",
+      "start_date": "2026-05-05",
+      "end_date": "2027-05-04",
+      "sum_insured": 1500000,
+      "covered_claims": ["fire", "burglary"]
+    },
+    {
+      "policy_id": "TR-4004",
+      "holder_name": "Test User I",
+      "policy_type": "travel",
+      "status": "active",
+      "start_date": "2026-08-25",
+      "end_date": "2026-09-20",
+      "sum_insured": 200000,
+      "covered_claims": ["baggage_loss", "medical_emergency", "trip_cancellation"]
+    },
+    {
+      "policy_id": "TR-4005",
+      "holder_name": "Test User J",
+      "policy_type": "travel",
+      "status": "active",
+      "start_date": "2026-11-15",
+      "end_date": "2026-12-15",
+      "sum_insured": 300000,
+      "covered_claims": ["baggage_loss", "medical_emergency"]
+    }
+  ]
+}

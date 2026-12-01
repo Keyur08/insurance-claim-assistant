@@ -1,0 +1,86 @@
+{
+  "_note": "Sample claim rules for coursework only. Not real insurer rules.",
+  "common_documents": ["Claim form", "Policyholder ID proof"],
+  "claim_rules": {
+    "health": {
+      "hospitalization": {
+        "rule_id": "R-HLT-01",
+        "label": "Hospitalization (reimbursement)",
+        "filing_deadline_days": 30,
+        "required_documents": ["Discharge summary", "Hospital bills", "Prescriptions", "Cancelled cheque"]
+      },
+      "day_care": {
+        "rule_id": "R-HLT-02",
+        "label": "Day-care procedure",
+        "filing_deadline_days": 30,
+        "required_documents": ["Day-care certificate", "Hospital bills", "Prescriptions", "Cancelled cheque"]
+      },
+      "maternity": {
+        "rule_id": "R-HLT-03",
+        "label": "Maternity",
+        "filing_deadline_days": 45,
+        "required_documents": ["Discharge summary", "Birth certificate", "Hospital bills", "Cancelled cheque"]
+      }
+    },
+    "motor": {
+      "accident": {
+        "rule_id": "R-MTR-01",
+        "label": "Accident damage",
+        "filing_deadline_days": 7,
+        "required_documents": ["FIR copy", "Driving licence", "Vehicle RC copy", "Repair estimate", "Accident photos"]
+      },
+      "theft": {
+        "rule_id": "R-MTR-02",
+        "label": "Vehicle theft",
+        "filing_deadline_days": 2,
+        "required_documents": ["FIR copy", "Vehicle RC copy", "All vehicle keys", "Non-traceable certificate"]
+      },
+      "windshield": {
+        "rule_id": "R-MTR-03",
+        "label": "Windshield damage",
+        "filing_deadline_days": 7,
+        "required_documents": ["Vehicle RC copy", "Damage photos", "Repair invoice"]
+      }
+    },
+    "home": {
+      "fire": {
+        "rule_id": "R-HOM-01",
+        "label": "Fire damage",
+        "filing_deadline_days": 15,
+        "required_documents": ["Fire brigade report", "Damage photos", "List of damaged items", "Property ownership proof"]
+      },
+      "flood": {
+        "rule_id": "R-HOM-02",
+        "label": "Flood damage",
+        "filing_deadline_days": 15,
+        "required_documents": ["Damage photos", "List of damaged items", "Property ownership proof"]
+      },
+      "burglary": {
+        "rule_id": "R-HOM-03",
+        "label": "Burglary",
+        "filing_deadline_days": 7,
+        "required_documents": ["FIR copy", "List of stolen items", "Purchase bills of stolen items", "Property ownership proof"]
+      }
+    },
+    "travel": {
+      "baggage_loss": {
+        "rule_id": "R-TRV-01",
+        "label": "Baggage loss",
+        "filing_deadline_days": 30,
+        "required_documents": ["Property Irregularity Report (PIR)", "Boarding pass", "Passport copy", "List of lost items"]
+      },
+      "medical_emergency": {
+        "rule_id": "R-TRV-02",
+        "label": "Medical emergency abroad",
+        "filing_deadline_days": 30,
+        "required_documents": ["Medical reports", "Hospital bills", "Passport copy", "Boarding pass"]
+      },
+      "trip_cancellation": {
+        "rule_id": "R-TRV-03",
+        "label": "Trip cancellation",
+        "filing_deadline_days": 30,
+        "required_documents": ["Booking confirmation", "Cancellation proof", "Reason proof (medical certificate etc.)"]
+      }
+    }
+  }
+}
