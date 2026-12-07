@@ -1,15 +1,4 @@
-"""
-NLU module for Insurance Claim Checklist Assistant
-Project #23 - Person 2: Natural Language Understanding
 
-Public interface:
-    parse(text) -> {"intent": str, "slots": {...}}
-    validate(slot, value) -> (ok: bool, error_msg: str)
-
-This module is deliberately independent of backend.service and uses only
-the Python standard library. Policy IDs and document names are based on the
-synthetic coursework data supplied with the project.
-"""
 
 import re
 from datetime import date, datetime
