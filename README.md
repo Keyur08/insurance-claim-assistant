@@ -82,9 +82,9 @@ Claim type keys used everywhere: `hospitalization`, `day_care`, `maternity`,
 | Member | Role |
 |---|---|
 | Keyur (coordinator) | Person 1: Data & Backend |
-| Deepak | Person 2: NLU |
-| Sejal | Person 3: Dialogue Manager |
-| Dhruv | Person 4: UI, Tests & Evaluation |
+| Dhruv | Person 2: NLU |
+| Deepak | Person 3: Dialogue Manager |
+| Blank | Person 4: UI, Tests & Evaluation |
 
 ## Data and AI disclosure
 
