@@ -21,9 +21,10 @@ pip install -r requirements.txt
 ## Run
 
 ```bash
-pytest -v                 # all tests
-python cli.py             # terminal chat (Person 3, coming)
-streamlit run app.py      # web UI (Person 4, coming)
+pytest -v                 # all unit and end-to-end tests
+python eval/run_eval.py   # evaluation metrics across scenarios
+python cli.py             # terminal chat
+streamlit run app.py      # web UI
 ```
 
 ## Project structure
@@ -35,8 +36,9 @@ streamlit run app.py      # web UI (Person 4, coming)
 | `backend/service.py` | Person 1 | Policy lookup, checklist, eligibility, missing documents |
 | `nlu/` | Person 2 | Intent detection, slot extraction, validation |
 | `dialogue/` | Person 3 | Conversation state, slot filling, corrections |
-| `app.py`, `eval/` | Person 4 | Streamlit UI, evaluation |
-| `tests/` | All | Unit and end-to-end tests |
+| `cli.py` | Person 3 | Terminal chat interface |
+| `app.py`, `eval/run_eval.py` | Person 4 | Streamlit web UI, evaluation metrics |
+| `tests/` | All | Backend, dialogue, and end-to-end tests |
 
 ## Module interfaces
 
